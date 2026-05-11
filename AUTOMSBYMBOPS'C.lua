@@ -99,22 +99,28 @@ gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 -- COLOR PALETTE
 -- ============================================================
 local C = {
-	bg        = Color3.fromRGB(8,  7,  14),
-	surface   = Color3.fromRGB(14, 12, 24),
-	panel     = Color3.fromRGB(18, 16, 30),
-	card      = Color3.fromRGB(24, 21, 40),
-	sidebar   = Color3.fromRGB(11,  9, 20),
-	accent    = Color3.fromRGB(130, 60, 240),
-	accentDim = Color3.fromRGB(75,  35, 140),
-	accentGlow= Color3.fromRGB(175, 120, 255),
-	accentSoft= Color3.fromRGB(100, 55, 190),
-	text      = Color3.fromRGB(220, 215, 245),
-	textMid   = Color3.fromRGB(145, 138, 175),
-	textDim   = Color3.fromRGB(75,  68, 100),
-	green     = Color3.fromRGB(55,  200, 110),
-	red       = Color3.fromRGB(220, 60,  75),
-	border    = Color3.fromRGB(38,  32,  62),
-	borderAct = Color3.fromRGB(100, 55, 190),
+	bg        = Color3.fromRGB(8, 10, 18),
+	surface   = Color3.fromRGB(12, 18, 28),
+	panel     = Color3.fromRGB(15, 22, 35),
+	card      = Color3.fromRGB(18, 26, 42),
+
+	sidebar   = Color3.fromRGB(10, 14, 24),
+
+	accent    = Color3.fromRGB(0,170,255), -- biru neon
+	accentDim = Color3.fromRGB(0,90,170),
+
+	accentGlow= Color3.fromRGB(255,140,0), -- oren glow
+	accentSoft= Color3.fromRGB(255,170,40),
+
+	text      = Color3.fromRGB(235,240,255),
+	textMid   = Color3.fromRGB(170,185,210),
+	textDim   = Color3.fromRGB(90,105,130),
+
+	green     = Color3.fromRGB(55,200,110),
+	red       = Color3.fromRGB(255,70,70),
+
+	border    = Color3.fromRGB(30,45,70),
+	borderAct = Color3.fromRGB(255,140,0),
 }
 
 -- ============================================================
