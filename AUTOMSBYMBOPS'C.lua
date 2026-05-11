@@ -1796,7 +1796,7 @@ hideBtn2.Active = true
 hideBtn2.Draggable = true
 hideBtn2.AutoButtonColor = false
 
-hideBtn2.Image = "rbxassetid://10186337"
+hideBtn2.Image = "rbxassetid://134589835664042"
 
 Instance.new("UICorner", hideBtn2).CornerRadius = UDim.new(1,0)
 
